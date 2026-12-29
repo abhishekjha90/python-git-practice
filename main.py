@@ -12,3 +12,8 @@ login()
 
 print("Learning Git and GitHub")
 print("My first GitHub update")
+
+def register():
+    print("User registration successful")
+
+register()
