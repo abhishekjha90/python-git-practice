@@ -1,7 +1,5 @@
 name = "Abhishek"
+age = 22
 
-def greet(name):
-    return f"Hello, {name}! Welcome to Python Developer Journey."
-
-print(greet(name))
-print("My first Git project")
+print("My name is", name)
+print("My age is", age)
