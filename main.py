@@ -17,3 +17,12 @@ def register():
     print("User registration successful")
 
 register()
+
+def student_profile(name, age, course):
+    print("----- Student Profile -----")
+    print("Name:", name)
+    print("Age:", age)
+    print("Course:", course)
+    print("Profile created successfully!")
+
+student_profile("Rahul", 21, "Python Development")
