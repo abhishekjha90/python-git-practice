@@ -26,3 +26,11 @@ def student_profile(name, age, course):
     print("Profile created successfully!")
 
 student_profile("Rahul", 21, "Python Development")
+
+def calculate_salary(basic_salary, bonus):
+    total_salary = basic_salary + bonus
+    print("Basic Salary:", basic_salary)
+    print("Bonus:", bonus)
+    print("Total Salary:", total_salary)
+
+calculate_salary(20000, 5000)
